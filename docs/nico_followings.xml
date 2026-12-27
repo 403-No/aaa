@@ -4,7 +4,15 @@
     <title>ニコニコ動画 - フォロー中の新着動画</title>
     <link>https://www.nicovideo.jp/my/follow</link>
     <description>フォロー中ユーザーの新着動画タイムライン</description>
-    <lastBuildDate>Sun, 27 Dec 2026 13:47:08 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 18:40:27 GMT</lastBuildDate>
+    <item>
+      <title>♪KONAMIはなぜ物語の続きを作らなかったのか/ミュージカル・ソング</title>
+      <link>https://www.nicovideo.jp/watch/sm47227461</link>
+      <guid isPermaLink="false">sm47227461</guid>
+      <description><img src="https://img.cdn.nimg.jp/s/nicovideo/thumbnails/47227461/47227461.46920342.original/r640x360l.webp?key=a2f6aafd2836e46dc3af71320aa0de912cb6986b99c86c1f7a66a877fada6d35"/><br/>投稿者: kiriya<br/>再生時間: 4:58</description>
+      <author>kiriya</author>
+      <pubDate>Mon, 28 Dec 2026 00:44:57 +0900</pubDate>
+    </item>
     <item>
       <title>近況とか自分語りとかそういうの</title>
       <link>https://www.nicovideo.jp/watch/sm47225314</link>
@@ -198,12 +206,12 @@
       <pubDate>Sat, 26 Dec 2026 17:00:00 +0900</pubDate>
     </item>
     <item>
-      <title>[Terraria]　ジャーニーで全アイテム研究の旅　４５　[ゆっくり実況]</title>
-      <link>https://www.nicovideo.jp/watch/sm47214002</link>
-      <guid isPermaLink="false">sm47214002</guid>
-      <description><img src="https://img.cdn.nimg.jp/s/nicovideo/thumbnails/47214002/47214002.77255577.original/r640x360l.webp?key=0fe4078a0b31e20be0290f5ff7a0784f80da0720b042c2a5a0c1550416d1e0aa"/><br/>投稿者: 歩く♪<br/>再生時間: 6:23</description>
-      <author>歩く♪</author>
-      <pubDate>Sat, 26 Dec 2026 09:00:00 +0900</pubDate>
+      <title>♪KONAMIはなぜ物語の続きを作らなかったのか/ミュージカル・ソング</title>
+      <link>https://www.nicovideo.jp/watch/sm47227461</link>
+      <guid isPermaLink="false">sm47227461</guid>
+      <description><img src="https://img.cdn.nimg.jp/s/nicovideo/thumbnails/47227461/47227461.46920342.original/r640x360l.webp?key=a2f6aafd2836e46dc3af71320aa0de912cb6986b99c86c1f7a66a877fada6d35"/><br/>投稿者: kiriya<br/>再生時間: 4:58</description>
+      <author>kiriya</author>
+      <pubDate>Mon, 28 Dec 2026 00:44:57 +0900</pubDate>
     </item>
     <item>
       <title>近況とか自分語りとかそういうの</title>
@@ -396,14 +404,6 @@
       <description><img src="https://img.cdn.nimg.jp/s/nicovideo/thumbnails/47218032/47218032.75312785.original/r640x360l.webp?key=0f5496018493a1bb26b0915451a67c10f2a22b678e4ad21a5ae8526af4849157"/><br/>投稿者: ぴにき<br/>再生時間: 9:56</description>
       <author>ぴにき</author>
       <pubDate>Sat, 26 Dec 2026 17:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>[Terraria]　ジャーニーで全アイテム研究の旅　４５　[ゆっくり実況]</title>
-      <link>https://www.nicovideo.jp/watch/sm47214002</link>
-      <guid isPermaLink="false">sm47214002</guid>
-      <description><img src="https://img.cdn.nimg.jp/s/nicovideo/thumbnails/47214002/47214002.77255577.original/r640x360l.webp?key=0fe4078a0b31e20be0290f5ff7a0784f80da0720b042c2a5a0c1550416d1e0aa"/><br/>投稿者: 歩く♪<br/>再生時間: 6:23</description>
-      <author>歩く♪</author>
-      <pubDate>Sat, 26 Dec 2026 09:00:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
